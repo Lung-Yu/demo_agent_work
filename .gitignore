@@ -1,0 +1,10 @@
+# Secret files — never commit real tokens
+.env
+.env.local
+
+# .NET build output
+obj/
+bin/
+
+# macOS
+.DS_Store
